@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tailwind css class</title>
+</head>
+<body class="bg-gray-300">
+    <!-- intro text-3xl= font size, font-bold= font bold mt-10 = margin top 10 px -->
+    <h1 class="text-3xl font-bold text-center mt-10">
+        Tailwind Css class
+    </h1>
+    <!-- Colors -->
+    <div class="text-center">
+    <p class="text-red-500">Red Text</p>
+    <p class="text-blue-500">Blue Text</p>
+    <p class="bg-green-200 p-4">Green Background</p>
+    </div>
+
+    <!-- Padding Margins  -->
+    <div class="bg-white p-6 m-4">
+        This box has padding and mergins
+    </div>
+
+    <!-- Flexbox -->
+    <div class="flex justify-between items-center bg-white p-4">
+        <div class="bg-blue-500 text-white p-2">
+            Logo
+        </div>
+        <div class="bg-green-500 text-white p-2">
+            Menu
+        </div>
+    </div>
+
+    <!-- hover effects button style -->
+     <div class="mt-10 ml-5 mb-20">
+    <button class="bg-blue-600 text-white px-6 py-2  
+    rounded-lg hover:bg-blue-700 transition">Click Me</button>
+    </div>
+
+    <!-- Responiveness sm mobile md meduim tablet lg laptop xl larg screen-->
+    <div class="mb-10">
+    <h1 class="text-xl md:text-3xl lg:text-5xl">
+        Resposnive Heading
+    </h1>
+</div>
+    <!-- girds and cards -->
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-white p-4 ml-2 mr-2 rounded-lg">
+            Card 1
+        </div>
+        <div class="bg-white p-4 ml-2 mr-2 rounded-lg">
+            Card 2
+        </div>
+        <div class="bg-white p-4">
+            Card 3
+        </div>
+     </div>
+     
+</body>
+</html>
