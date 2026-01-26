@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body class="bg-blue-100">
+    
+    <!-- Box Modal -->
+    <!-- w=width, h=height , by default tailwind css use rem 1rem=16px -->
+     <div class="w-64 h-32 bg-blue-500 flex items-center justify-center mb-4">
+        Box
+     </div>
+
+     <!-- Border round -->
+     <div class="border-2 border-red-500 w-64 h-32 rounded-lg p-4 mb-4">
+        Border Box
+     </div>
+
+     <!-- Shadow -->
+      <div class="shadow-lg p-6 bg-white">
+        Shadow Card
+      </div>
+
+      <!-- flexbox horizontal layout -->
+
+      <div class="flex gap-4 mt-4">
+        <div class="bg-green-500 p-4 text-white rounded-lg w-64 h-32">First Div</div>
+        <div class="bg-blue-500 p-4 text-white w-64 h-32d rounded-lg">Second Div</div>
+      </div>
+
+      <!-- center anything -->
+       <div class="flex items-center justify-center h-40 bg-gray-200 border-2
+       border-blue-500 mt-5">
+        <p>Centered</p>
+       </div>
+
+       <!-- responsive flex -->
+        <div class="flex gap-4 flex-col md:flex-row lg:flex-col">
+            <div class="bg-red-500 p-4">first div</div>
+            <div class="bg-blue-400 p-4">second div</div>
+        </div>
+
+        <!-- Grid  responsive grid-->
+         <div class="mt-5 grid sm:gird-cols-2 lg:grid-cols-3 gap-4 mb-4
+          md:grid-cols-2">
+            <div class="bg-white p-4 shadow-lg">First</div>
+            <div class="bg-white p-4 shadow">Second</div>
+            <div class="bg-white p-4 shadow">Third</div>
+         </div>
+</body>
+</html>
