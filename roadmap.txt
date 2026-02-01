@@ -1,8 +1,8 @@
 | Video | Topic                   | Status |
 | ----- | ----------------------- | -----  |
 | 1     | Tailwind Basics + Setup | Done   |
-| 2     | Layout, Flexbox, Grid   |        |
-| 3     | Forms & Login Page      |        |
+| 2     | Layout, Flexbox, Grid   | Done   |
+| 3     | Forms & Login Page      | Done   |
 | 4     | Navbar & Footer         |        | 
 | 5     | Complete Landing Page   |        |
 | 6     | Tailwind + JS           |        | 
