@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+  </head>
+  <body class="bg-gray-100">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg mx-4 mt-4 rounded-2xl relative">
+      <div
+        class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold text-blue-600">MyWebsite</h1>
+
+        <input type="checkbox"  id="menu-toggle" class="peer hidden">
+        <label for="menu-toggle" class="md:hidden cursor-pointer p-2 
+        hover:bg-gray-100 rounded-lg transition">
+          <div class="space-y-1.5">
+            <span class="block w-6 h-0.5 bg-gray-800 transition"></span>
+            <span class="block w-6 h-0.5 bg-gray-800 transition"></span>
+            <span class="block w-6 h-0.5 bg-gray-800 transition"></span>
+          </div>
+        </label>
+        <!-- Desktop Navbar -->
+        <ul class="hidden md:flex gap-6 font-medium">
+          <li>
+            <a href="http://" class="
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Home</a>
+          </li>
+          <li>
+            <a href="http://" class="
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">About</a>
+          </li>
+          <li>
+            <a href="http://" class="
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Services</a>
+          </li>
+          <li>
+            <a href="http://" class="
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Contact</a>
+          </li>
+        </ul>
+        <!-- Mobile Navbar -->
+        <div class="bg-white w-full top-full left-0 shadow-xl rounded-2xl 
+        mt-2 transition-all duration-300 peer-checked:max-h-64 md:hidden
+        ease-in-out max-h-0 overflow-hidden absolute">
+          <ul class="flex flex-col px-6 py-4 space-y-3 bg-white">
+          <li>
+            <a href="http://" class="block
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Home</a>
+          </li>
+          <li>
+            <a href="http://" class="block
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">About</a>
+          </li>
+          <li>
+            <a href="http://" class="block
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Services</a>
+          </li>
+          <li>
+            <a href="http://" class="block
+            hover:bg-blue-600 hover:text-white px-4 py-2 rounded-lg 
+            transition duration-300 text-gray-500">Contact</a>
+          </li>
+        </ul>
+        </div>
+        
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="max-w-7xl mx-auto px-6 py-6">
+      <h2 class="text-3xl font-bold text-gray-800">Welcom to my website</h2>
+      <p class="text-gray-600 mt-4">
+        this is a sample tailwind css main content
+      </p>
+    </main>
+
+    <!-- footer -->
+    <footer class="bg-gray-900 text-white mt-20 mx-4 mb-4 rounded-2xl shadow-2xl">
+      <div
+        class="max-w-7xl mx-auto px-6 py-6 grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        <!-- Column 1 -->
+        <div>
+          <h2 class="text-xl font-bold mb-4">MyWebsite</h2>
+          <p class="text-gray-400">
+            Buidling modern websites with tailwind css
+          </p>
+        </div>
+        <!-- Column 2 -->
+
+        <div>
+          <h2 class="text-xl font-bold mb-4">Quick Links</h2>
+          <ul class="space-y-2 text-gray-400">
+            <li>
+              <a href="http://" class="hover:text-white">Home</a>
+            </li>
+            <li>
+              <a href="http://" class="hover:text-white">About</a>
+            </li>
+            <li>
+              <a href="http://" class="hover:text-white">Services</a>
+            </li>
+            <li>
+              <a href="http://" class="hover:text-white">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+          <h2 class="text-xl font-bold mb-4">Contact</h2>
+          <p class="text-gray-400">Email: Email@example.com</p>
+          <p class="text-gray-400">Phone: +93848484884</p>
+        </div>
+
+        <div class="text-center text-gray-500 py-4 border-t border-gray-700">
+          @ 2026 MyWebsite. All Rights reserved.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

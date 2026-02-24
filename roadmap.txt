@@ -3,7 +3,7 @@
 | 1     | Tailwind Basics + Setup | Done   |
 | 2     | Layout, Flexbox, Grid   | Done   |
 | 3     | Forms & Login Page      | Done   |
-| 4     | Navbar & Footer         |        | 
+| 4     | Navbar & Footer         | Done   | 
 | 5     | Complete Landing Page   |        |
 | 6     | Tailwind + JS           |        | 
 | 7     | Tailwind CLI (Advanced) |        |
